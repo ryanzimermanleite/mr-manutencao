@@ -283,6 +283,8 @@
       cta.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto);
     };
     gasto.addEventListener("input", atualizar);
+    // O simulador só calcula: o formulário nunca é enviado (sem onsubmit no HTML, por causa da política de segurança).
+    if (gasto.form) gasto.form.addEventListener("submit", function (e) { e.preventDefault(); });
     atualizar();
   }
 
