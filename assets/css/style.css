@@ -294,8 +294,8 @@ svg:not([viewBox]):not(.sprite) {
   animation: rolar 52s linear infinite;
 }
 .logos-faixa:hover .logos-trilho { animation-play-state: paused; }
-.logos-trilho li { width: 132px; height: 58px; display: grid; place-items: center; flex: none; }
-.logos-trilho img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.logos-trilho li { width: 132px; height: 58px; display: flex; align-items: center; justify-content: center; flex: none; }
+.logos-trilho img { min-width: 0; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
 @keyframes rolar { to { transform: translateX(-100%); } }
 
 /* ---------- manifesto (texto grande que acende ao rolar) ---------- */
